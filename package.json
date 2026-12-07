@@ -1,0 +1,12 @@
+{
+  "name": "grail-local-club",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Локальный прототип клуба коллекционеров стритвира GRAIL",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/core.test.cjs",
+    "check": "node --check core.js && node --check club-app.js && node --check server.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
